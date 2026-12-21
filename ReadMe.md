@@ -13,8 +13,7 @@
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=justinthedev3&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ## 🏆 GitHub Trophies
-[![trophy](https://vercel.app)](https://github.com)
-
+[![trophy](https://ryglcloud.net)](https://github.com/ryo-ma/github-profile-trophy)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=dark)
