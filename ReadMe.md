@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋🏾 Hey, I'm Ryan! An aspiring software engineer from Ghana 🇬🇭 with an interest in software development, product design, and building digital experiences.<br><br>Currently building Posty, a tech community platform for Ghana and West Africa, while exploring new technologies and working on personal projects.<br><br>I enjoy taking ideas from concept to reality, solving problems, and experimenting with different approaches to development and design.<br><br>Outside of tech, I'm an anime enthusiast, an aspiring novelist, and someone who appreciates good storytelling, good music and creative thinking.
+👋🏾 Hey, I'm Ryan! An aspiring software engineer from Ghana 🇬🇭 with an interest in software development, product design, and building digital experiences.<br><br>Currently building Posty, a tech community platform for Ghana and West Africa, while exploring new technologies and working on personal projects.<br><br>I enjoy taking ideas from concept to reality, solving problems, and experimenting with different approaches to development and design.<br><br>Outside of tech, I'm an anime enthusiast, a novice novelist, and someone who appreciates good storytelling, good music and creative thinking.
 
 
 ## 🌐 Socials:
