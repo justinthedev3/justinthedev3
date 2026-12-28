@@ -16,7 +16,7 @@
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=dark)
 
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=justinthedev3&limit=5&theme=dark&combine_all_ye
+![](https://github-contributor-stats.vercel.app/api?username=justinthedev3&limit=5&theme=dark&combine_all_y
 
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
